@@ -1,0 +1,4 @@
+Model,Average Accuracy (%)
+Logistic Regression,73.79663819233949
+Decision Tree,65.40810140534583
+Random Forest,73.79608707632957
